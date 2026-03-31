@@ -1,0 +1,11 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+
+# Python local server cache
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+

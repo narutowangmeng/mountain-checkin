@@ -1,0 +1,389 @@
+﻿{
+  "spots": [
+    {
+      "id": 1,
+      "name": "紫金山",
+      "alias": "钟山",
+      "district": "玄武区",
+      "altitude": 448,
+      "duration": "2-3小时",
+      "difficulty": "中等",
+      "distance": 8.5,
+      "description": "南京第一山，国家5A级景区。主峰北高峰海拔448米，是南京最高峰。山上有中山陵、明孝陵、灵谷寺等著名景点，森林覆盖率高，空气清新，是南京市民最喜爱的登山胜地。",
+      "features": [
+        "中山陵",
+        "明孝陵",
+        "灵谷寺",
+        "天文台",
+        "梅花山"
+      ],
+      "latitude": 32.0576,
+      "longitude": 118.8568,
+      "image": "https://picsum.photos/400/300?random=1"
+    },
+    {
+      "id": 2,
+      "name": "栖霞山",
+      "alias": "摄山",
+      "district": "栖霞区",
+      "altitude": 286,
+      "duration": "2-3小时",
+      "difficulty": "中等",
+      "distance": 22,
+      "description": "中国四大赏枫胜地之一，秋季红叶闻名天下。海拔286米，山上有千年古刹栖霞寺，佛教三论宗祖庭。每年秋季红枫节吸引数十万游客。",
+      "features": [
+        "栖霞寺",
+        "红枫",
+        "千佛岩",
+        "舍利塔"
+      ],
+      "latitude": 32.1456,
+      "longitude": 118.9567,
+      "image": "https://picsum.photos/400/300?random=2"
+    },
+    {
+      "id": 3,
+      "name": "牛首山",
+      "alias": "天阙山",
+      "district": "江宁区",
+      "altitude": 243,
+      "duration": "3-4小时",
+      "difficulty": "中等",
+      "distance": 18,
+      "description": "佛教名山，供奉着世界上唯一的释迦牟尼佛顶骨舍利。牛首山文化旅游区建有佛顶宫、佛顶塔等宏伟建筑，是南京新兴的文化地标和登山胜地。",
+      "features": [
+        "佛顶宫",
+        "佛顶塔",
+        "弘觉寺塔",
+        "佛顶寺"
+      ],
+      "latitude": 31.9234,
+      "longitude": 118.7567,
+      "image": "https://picsum.photos/400/300?random=3"
+    },
+    {
+      "id": 4,
+      "name": "老山国家森林公园",
+      "alias": "老山",
+      "district": "浦口区",
+      "altitude": 442,
+      "duration": "4-5小时",
+      "difficulty": "中等偏难",
+      "distance": 25,
+      "description": "南京最大的国家森林公园，被誉为南京绿肺。主峰大刺山海拔442米，森林覆盖率高达95%，有丰富的动植物资源。是户外徒步、露营的绝佳去处。",
+      "features": [
+        "老山森林",
+        "惠济寺",
+        "琥珀泉",
+        "白马湖"
+      ],
+      "latitude": 32.0789,
+      "longitude": 118.5678,
+      "image": "https://picsum.photos/400/300?random=4"
+    },
+    {
+      "id": 5,
+      "name": "将军山",
+      "alias": "",
+      "district": "江宁区",
+      "altitude": 321,
+      "duration": "2-3小时",
+      "difficulty": "中等",
+      "distance": 15,
+      "description": "因南宋抗金名将岳飞曾在此屯兵而得名。山势雄伟，有小九寨沟之称的水杉林景区，是天然的森林氧吧，适合周末休闲登山。",
+      "features": [
+        "水杉林",
+        "将军大道",
+        "生态茶园"
+      ],
+      "latitude": 31.9123,
+      "longitude": 118.7234,
+      "image": "https://picsum.photos/400/300?random=5"
+    },
+    {
+      "id": 6,
+      "name": "方山",
+      "alias": "天印山",
+      "district": "江宁区",
+      "altitude": 208,
+      "duration": "2小时",
+      "difficulty": "简单",
+      "distance": 20,
+      "description": "方山是一座死火山，因山体呈方形而得名。山顶有方山地质公园，可观看火山地质奇观。方山定林寺斜塔是世界第一斜塔，比比萨斜塔还斜。",
+      "features": [
+        "定林寺斜塔",
+        "火山地质",
+        "方山洞玄观"
+      ],
+      "latitude": 31.8765,
+      "longitude": 118.8234,
+      "image": "https://picsum.photos/400/300?random=6"
+    },
+    {
+      "id": 7,
+      "name": "幕府山",
+      "alias": "白石山",
+      "district": "鼓楼区",
+      "altitude": 190,
+      "duration": "2小时",
+      "difficulty": "简单",
+      "distance": 10,
+      "description": "长江南岸的天然屏障，有幕府登高之景。山上有多处古迹和摩崖石刻，登顶可俯瞰长江壮丽景色，是市区内登高望远的绝佳选择。",
+      "features": [
+        "燕子矶",
+        "幕府登高",
+        "头台洞",
+        "二台洞"
+      ],
+      "latitude": 32.0891,
+      "longitude": 118.7456,
+      "image": "https://picsum.photos/400/300?random=7"
+    },
+    {
+      "id": 8,
+      "name": "燕子矶",
+      "alias": "",
+      "district": "栖霞区",
+      "altitude": 36,
+      "duration": "1小时",
+      "difficulty": "简单",
+      "distance": 12,
+      "description": "长江三大名矶之一，山石直立江上，形似燕子展翅。乾隆帝曾在此题写燕子矶三字。观长江日落的绝佳地点，被赞为万里长江第一矶。",
+      "features": [
+        "御碑亭",
+        "观澜阁",
+        "夕照楼"
+      ],
+      "latitude": 32.1023,
+      "longitude": 118.7891,
+      "image": "https://picsum.photos/400/300?random=8"
+    },
+    {
+      "id": 9,
+      "name": "汤山",
+      "alias": "",
+      "district": "江宁区",
+      "altitude": 293,
+      "duration": "2-3小时",
+      "difficulty": "中等",
+      "distance": 28,
+      "description": "以温泉闻名，是世界著名温泉疗养胜地。汤山古猿人洞发现了南京直立人化石，有重要的考古价值。登山后泡温泉是完美的休闲组合。",
+      "features": [
+        "温泉",
+        "猿人洞",
+        "阳山碑材"
+      ],
+      "latitude": 31.9012,
+      "longitude": 118.9876,
+      "image": "https://picsum.photos/400/300?random=9"
+    },
+    {
+      "id": 10,
+      "name": "青龙山",
+      "alias": "",
+      "district": "江宁区",
+      "altitude": 277,
+      "duration": "2-3小时",
+      "difficulty": "中等",
+      "distance": 16,
+      "description": "因山体蜿蜒如青龙而得名，是南京东郊的重要山体。植被茂盛，空气清新，有多条登山线路，适合不同体能的人群。",
+      "features": [
+        "青龙洞",
+        "生态步道"
+      ],
+      "latitude": 31.9345,
+      "longitude": 118.8123,
+      "image": "https://picsum.photos/400/300?random=10"
+    },
+    {
+      "id": 11,
+      "name": "祖堂山",
+      "alias": "",
+      "district": "江宁区",
+      "altitude": 256,
+      "duration": "2小时",
+      "difficulty": "简单",
+      "distance": 18,
+      "description": "南唐二陵所在地，是南唐先主李昪和中主李璟的陵墓。山上有宏觉寺，是牛首山的支脉，登山路况较好，适合休闲登山。",
+      "features": [
+        "南唐二陵",
+        "宏觉寺",
+        "幽栖寺"
+      ],
+      "latitude": 31.8876,
+      "longitude": 118.7123,
+      "image": "https://picsum.photos/400/300?random=11"
+    },
+    {
+      "id": 12,
+      "name": "九华山",
+      "alias": "",
+      "district": "玄武区",
+      "altitude": 61,
+      "duration": "1小时",
+      "difficulty": "简单",
+      "distance": 5,
+      "description": "南京城内小山，山顶有三藏塔，是为纪念唐代高僧玄奘而建。山虽不高，但位于城区中心，交通便利，是市民晨练的好去处。",
+      "features": [
+        "三藏塔",
+        "玄奘寺"
+      ],
+      "latitude": 32.0456,
+      "longitude": 118.7891,
+      "image": "https://picsum.photos/400/300?random=12"
+    },
+    {
+      "id": 13,
+      "name": "清凉山",
+      "alias": "石头山",
+      "district": "鼓楼区",
+      "altitude": 73,
+      "duration": "1小时",
+      "difficulty": "简单",
+      "distance": 4,
+      "description": "南京城西名山，有清凉问佛之景。山上有清凉寺、崇正书院等古迹。秋季银杏金黄，是南京赏银杏的好去处。",
+      "features": [
+        "清凉寺",
+        "崇正书院",
+        "银杏谷"
+      ],
+      "latitude": 32.0567,
+      "longitude": 118.7567,
+      "image": "https://picsum.photos/400/300?random=13"
+    },
+    {
+      "id": 14,
+      "name": "狮子山",
+      "alias": "卢龙山",
+      "district": "鼓楼区",
+      "altitude": 78,
+      "duration": "1小时",
+      "difficulty": "简单",
+      "distance": 6,
+      "description": "山上有阅江楼，与黄鹤楼、岳阳楼、滕王阁合称江南四大名楼。登楼可俯瞰长江和南京城，是南京的地标性景点。",
+      "features": [
+        "阅江楼",
+        "静海寺",
+        "天妃宫"
+      ],
+      "latitude": 32.0789,
+      "longitude": 118.7234,
+      "image": "https://picsum.photos/400/300?random=14"
+    },
+    {
+      "id": 15,
+      "name": "珍珠泉公园",
+      "alias": "",
+      "district": "浦口区",
+      "altitude": 120,
+      "duration": "2-3小时",
+      "difficulty": "简单",
+      "distance": 20,
+      "description": "国家4A级景区，以泉水闻名。泉水如珍珠般涌出，故得名。园内有野生动物园、竹筏漂流等娱乐项目，是集登山、休闲、娱乐于一体的综合景区。",
+      "features": [
+        "珍珠泉",
+        "野生动物园",
+        "竹筏漂流",
+        "长城"
+      ],
+      "latitude": 32.1234,
+      "longitude": 118.6012,
+      "image": "https://picsum.photos/400/300?random=15"
+    },
+    {
+      "id": 16,
+      "name": "无想山",
+      "alias": "",
+      "district": "溧水区",
+      "altitude": 215,
+      "duration": "3-4小时",
+      "difficulty": "中等",
+      "distance": 45,
+      "description": "南京溧水区的名山，有无想寺、天池等景点。山林茂密，环境清幽，有无想禅音之景。是远离城市喧嚣、亲近自然的理想之地。",
+      "features": [
+        "无想寺",
+        "天池",
+        "瀑布"
+      ],
+      "latitude": 31.6789,
+      "longitude": 118.9012,
+      "image": "https://picsum.photos/400/300?random=16"
+    },
+    {
+      "id": 17,
+      "name": "游子山",
+      "alias": "",
+      "district": "高淳区",
+      "altitude": 187,
+      "duration": "2-3小时",
+      "difficulty": "简单",
+      "distance": 85,
+      "description": "高淳第一山，因孔子周游列国曾在此登高远眺而得名。山上有真如禅寺，是苏南佛教圣地。山脚下的游子山国家森林公园是露营野餐的好去处。",
+      "features": [
+        "真如禅寺",
+        "森林公园",
+        "农家乐"
+      ],
+      "latitude": 31.3234,
+      "longitude": 118.8765,
+      "image": "https://picsum.photos/400/300?random=17"
+    },
+    {
+      "id": 18,
+      "name": "翠屏山",
+      "alias": "",
+      "district": "江宁区",
+      "altitude": 165,
+      "duration": "1.5小时",
+      "difficulty": "简单",
+      "distance": 14,
+      "description": "江宁区城区内的休闲山体公园，建有环山步道和观景平台。是周边居民日常登山健身的主要场所，交通便利，适合晨练和傍晚散步。",
+      "features": [
+        "环山步道",
+        "观景平台",
+        "休闲广场"
+      ],
+      "latitude": 31.9456,
+      "longitude": 118.7789,
+      "image": "https://picsum.photos/400/300?random=18"
+    },
+    {
+      "id": 19,
+      "name": "灵岩山",
+      "alias": "",
+      "district": "六合区",
+      "altitude": 184,
+      "duration": "2小时",
+      "difficulty": "简单",
+      "distance": 35,
+      "description": "六合区名山，有灵岩积雪之景，为金陵四十八景之一。山上有灵岩寺，始建于唐代，历史悠久。春季山花烂漫，是郊游踏青的好去处。",
+      "features": [
+        "灵岩寺",
+        "古银杏",
+        "灵岩积雪"
+      ],
+      "latitude": 32.3567,
+      "longitude": 118.8234,
+      "image": "https://picsum.photos/400/300?random=19"
+    },
+    {
+      "id": 20,
+      "name": "金牛湖",
+      "alias": "金牛山",
+      "district": "六合区",
+      "altitude": 131,
+      "duration": "2-3小时",
+      "difficulty": "简单",
+      "distance": 50,
+      "description": "南京最大的人工湖，湖畔有金牛山。这里是2014年青奥会帆船比赛场地，湖光山色，风景优美。可以登山观湖，也可以进行水上运动。",
+      "features": [
+        "金牛山",
+        "帆船基地",
+        "野生动物世界"
+      ],
+      "latitude": 32.5123,
+      "longitude": 118.9012,
+      "image": "https://picsum.photos/400/300?random=20"
+    }
+  ]
+}

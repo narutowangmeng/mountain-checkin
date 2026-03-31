@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>名山打卡 - 南京山峰公园大全</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Critical CSS for fast first paint */
+    body { background: #F7F9FC; margin: 0; }
+    .loading { position: fixed; inset: 0; background: white; display: flex; align-items: center; justify-content: center; z-index: 9999; }
+    .loading-spinner { width: 40px; height: 40px; border: 3px solid #E8EAED; border-top-color: #2D8C4E; border-radius: 50%; animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <!-- Loading -->
+  <div class="loading" id="loading">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <!-- Hero Banner -->
+  <header class="hero">
+    <img class="hero-bg" src="https://picsum.photos/800/440?random=hero" alt="">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-logo">
+        <span>⛰️</span>
+      </div>
+      <h1 class="hero-title">名山打卡</h1>
+      <p class="hero-subtitle">南京 · 山峰与公园</p>
+    </div>
+  </header>
+
+  <!-- 搜索 -->
+  <div class="search-section">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="搜索山峰或公园...">
+    </div>
+  </div>
+
+  <!-- 定位 -->
+  <div class="location-bar" id="locationBar">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+    <span id="locationText">正在获取位置...</span>
+  </div>
+
+  <!-- Tab -->
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="nearby"><span>附近推荐</span></button>
+    <button class="tab-btn" data-tab="district"><span>按区域</span></button>
+    <button class="tab-btn" data-tab="altitude"><span>按高度</span></button>
+    <button class="tab-btn" data-tab="difficulty"><span>按难易</span></button>
+  </nav>
+
+  <!-- 内容 -->
+  <main class="content">
+    <!-- 附近推荐 -->
+    <section class="tab-content active" id="nearbyTab">
+      <div class="spots-list" id="nearbyList"></div>
+    </section>
+
+    <!-- 按区域 -->
+    <section class="tab-content" id="districtTab">
+      <div class="district-scroll" id="districtFilter"></div>
+      <div class="spots-list" id="districtList"></div>
+    </section>
+
+    <!-- 按高度 -->
+    <section class="tab-content" id="altitudeTab">
+      <div class="district-scroll" id="altitudeFilter"></div>
+      <div class="spots-list" id="altitudeList"></div>
+    </section>
+
+    <!-- 按难易 -->
+    <section class="tab-content" id="difficultyTab">
+      <div class="district-scroll" id="difficultyFilter"></div>
+      <div class="spots-list" id="difficultyList"></div>
+    </section>
+  </main>
+
+  <!-- 详情弹窗 -->
+  <div class="modal" id="spotModal">
+    <div class="modal-header">
+      <img class="modal-img" id="modalImg" src="" alt="">
+      <div class="modal-header-overlay"></div>
+      <button class="modal-back" id="modalBack">←</button>
+    </div>
+    <div class="modal-body">
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-alias" id="modalAlias"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      
+      <div class="modal-grid">
+        <div class="modal-grid-item">
+          <label>📍 区域</label>
+          <span id="modalDistrict"></span>
+        </div>
+        <div class="modal-grid-item">
+          <label>⛰️ 海拔</label>
+          <span id="modalAltitude"></span>
+        </div>
+        <div class="modal-grid-item">
+          <label>⏱️ 建议时长</label>
+          <span id="modalDuration"></span>
+        </div>
+        <div class="modal-grid-item">
+          <label>📊 难度</label>
+          <span id="modalDifficulty"></span>
+        </div>
+      </div>
+
+      <div class="modal-section">
+        <h3>景点介绍</h3>
+        <p id="modalDesc"></p>
+      </div>
+
+      <div class="modal-section">
+        <h3>主要看点</h3>
+        <div class="features-grid" id="modalFeatures"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
